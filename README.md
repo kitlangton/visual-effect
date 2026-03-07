@@ -9,8 +9,8 @@ An interactive Next.js app that visualizes how Effect operations execute over ti
 ## Local Development
 
 ```bash
-pnpm install
-pnpm dev
+bun install
+bun run dev
 ```
 
 ## License
